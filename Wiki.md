@@ -13,4 +13,4 @@ Naudojimo vadovas randamas [README](https://github.com/LUKJUS/GymESHOP/edit/main
 **Server:** [MariaDB](https://mariadb.org), [Apache](https://httpd.apache.org)
 **Comunication & planning**: Jira darbų planavimui ir pasiskirstymui, discord ir messenger comunikacijai.
 ## Testavimas
-
+[add here]
