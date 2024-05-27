@@ -6,7 +6,7 @@ Svetainės savybės: 1. Pradinis puslapis: Pagrindinis puslapis bus pirmas dalyk
 ## Vartotojo dokumentacija
 Naudojimo vadovas randamas [README](https://github.com/LUKJUS/GymESHOP/edit/main/README.md) projekto aprašyme.
 ## Naudotos technologijos
-**Development**
+**Development:**
 [ASP.NET Core 8](https://dotnet.microsoft.com/en-us/),
 [Bootstrap](https://getbootstrap.com),
  [MySql](https://www.mysql.com) 
