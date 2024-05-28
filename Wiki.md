@@ -14,3 +14,4 @@ Naudojimo vadovas randamas [README](https://github.com/LUKJUS/GymESHOP/edit/main
 **Comunication & planning**: Jira darbų planavimui ir pasiskirstymui, discord ir messenger comunikacijai.
 ## Testavimas
 [add here]
+
